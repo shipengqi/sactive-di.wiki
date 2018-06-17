@@ -2,6 +2,18 @@
 
 Dependency injector for Node.js.
 
+[![Build status][travis-image]][travis-url]
+[![Coverage][cov-image]][cov-url]
+[![NPM version][npm-image]][npm-url]
+[![License][license-image]][license-url]
+
+[![NPM](https://nodei.co/npm/sactive-di.png?downloads=true)](https://nodei.co/npm/sactive-di/)
+
+## Installation
+```bash
+npm install sactive-di
+```
+
 ## Usage
 
 **`sactive-di`目前只支持类的依赖注入。**
@@ -203,3 +215,25 @@ deleteInstance(name);
 deleteInstances(names);
 ```
 - names：`Array`，一组实例名，加上`$$`，例如：`di.deleteInstances(['$$logger', '$$test'])`。
+
+## Tests
+Install the dependencies, then run `npm test`:
+``` bash
+npm install
+npm test
+
+#coverage
+npm run test:cov
+```
+
+## TODO
+- Engilsh Documentation
+
+[npm-image]: https://img.shields.io/npm/v/sactive-di.svg
+[npm-url]: https://www.npmjs.com/package/sactive-di
+[travis-image]: https://travis-ci.org/sactive/sactive-di.svg?branch=master
+[travis-url]: https://www.travis-ci.org/sactive/sactive-di
+[cov-image]: https://codecov.io/gh/sactive/sactive-di/branch/master/graph/badge.svg
+[cov-url]: https://codecov.io/gh/sactive/sactive-di
+[license-image]: http://img.shields.io/npm/l/sactive-di.svg
+[license-url]: ./LICENSE
